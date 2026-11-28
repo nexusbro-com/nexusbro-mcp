@@ -1,0 +1,12 @@
+{
+  "name": "nexusbro",
+  "version": "1.1.1",
+  "description": "Free website and SEO audit: a 0 to 100 health score, the top issues and a fix prompt for any public site.",
+  "mcpServers": {
+    "nexusbro": {
+      "httpUrl": "https://nexusbro.com/api/agents/mcp",
+      "timeout": 120000
+    }
+  },
+  "contextFileName": "NEXUSBRO.md"
+}

@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "nexusbro": {
+      "url": "https://nexusbro.com/api/agents/mcp"
+    }
+  }
+}
