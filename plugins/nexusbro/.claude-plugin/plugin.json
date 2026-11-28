@@ -1,0 +1,26 @@
+{
+  "name": "nexusbro",
+  "displayName": "NexusBro",
+  "version": "1.1.1",
+  "description": "Free website and SEO audit: a 0 to 100 health score, the top issues and a fix prompt for any public site.",
+  "author": {
+    "name": "NexusBro",
+    "url": "https://nexusbro.com"
+  },
+  "homepage": "https://nexusbro.com",
+  "repository": "https://github.com/nexusbro-com/nexusbro-mcp",
+  "license": "Proprietary",
+  "keywords": [
+    "website audit",
+    "seo",
+    "page speed",
+    "accessibility",
+    "security headers",
+    "broken links"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://nexusbro.com/api-docs#mcp",
+  "supportUrl": "https://nexusbro.com/api-docs",
+  "privacyPolicyUrl": "https://nexusbro.com/privacy",
+  "termsOfServiceUrl": "https://nexusbro.com/terms"
+}
