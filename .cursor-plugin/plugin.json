@@ -1,7 +1,7 @@
 {
   "name": "nexusbro",
-  "description": "Free website and SEO audit: a 0 to 100 health score, the top issues and a fix prompt for any public site.",
-  "version": "1.1.1",
+  "version": "1.2.0",
+  "description": "Website and SEO audit: a health score from 0 to 100, the top issues with how to fix them, and a link to the full report.",
   "author": {
     "name": "NexusBro",
     "url": "https://nexusbro.com"
@@ -11,11 +11,16 @@
   "license": "Proprietary",
   "keywords": [
     "website audit",
+    "seo audit",
     "seo",
     "page speed",
+    "core web vitals",
+    "broken links",
     "accessibility",
     "security headers",
-    "broken links"
+    "meta tags",
+    "structured data",
+    "landing page"
   ],
   "logo": "assets/logo.png"
 }
