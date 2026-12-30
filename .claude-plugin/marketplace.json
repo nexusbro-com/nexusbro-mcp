@@ -1,6 +1,6 @@
 {
   "name": "nexusbro",
-  "description": "NexusBro: free website and SEO audit tools for your coding agent.",
+  "description": "NexusBro: website and SEO audit tools for your assistant.",
   "owner": {
     "name": "NexusBro",
     "url": "https://nexusbro.com"
@@ -9,7 +9,7 @@
     {
       "name": "nexusbro",
       "source": "./plugins/nexusbro",
-      "description": "Free website and SEO audit: a 0 to 100 health score, the top issues and a fix prompt for any public site."
+      "description": "Website and SEO audit: a health score from 0 to 100, the top issues with how to fix them, and a link to the full report."
     }
   ]
 }
