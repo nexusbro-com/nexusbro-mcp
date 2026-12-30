@@ -29,7 +29,8 @@ In the Remote Servers tab, enter Server Name `nexusbro`, Server URL `https://nex
 
 ## Notes
 
-- Both tools are read only.
-- `audit_website` takes one input, `url`, a public website or page. A local or private address is refused.
-- An audit takes 20 to 90 seconds. Free audits are limited per day.
+- `audit_website` takes one input, `url`, a public website or page. A local or private address is refused. It saves the report on nexusbro.com as an unlisted page and changes nothing on the audited site.
+- `audit_checks` takes no input and saves nothing.
+- An audit usually takes under a minute. The number of audits a day is limited.
+- Other apps, step by step: https://nexusbro.com/connect
 - Documentation: https://nexusbro.com/api-docs#mcp
