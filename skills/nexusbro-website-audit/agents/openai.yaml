@@ -1,0 +1,7 @@
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "nexusbro"
+      description: "Website and SEO audit"
+      transport: "streamable_http"
+      url: "https://nexusbro.com/api/agents/mcp"
