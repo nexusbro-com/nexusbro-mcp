@@ -1,0 +1,20 @@
+{
+  "name": "nexusbro",
+  "interface": {
+    "displayName": "NexusBro"
+  },
+  "plugins": [
+    {
+      "name": "nexusbro",
+      "source": {
+        "source": "local",
+        "path": "./plugins/nexusbro"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}
